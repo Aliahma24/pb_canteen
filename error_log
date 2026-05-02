@@ -1,0 +1,533 @@
+[05-Jun-2025 05:53:06 UTC] PHP Warning:  Undefined array key "old_product_image" in /home/phindacademy/public_html/canteen/pos/edit_product.php on line 41
+[05-Jun-2025 05:53:06 UTC] PHP Warning:  unlink($old_product_image): No such file or directory in /home/phindacademy/public_html/canteen/pos/edit_product.php on line 90
+[05-Jun-2025 05:55:37 UTC] PHP Warning:  Undefined array key "old_product_image" in /home/phindacademy/public_html/canteen/pos/edit_product.php on line 41
+[05-Jun-2025 05:55:37 UTC] PHP Deprecated:  unlink(): Passing null to parameter #1 ($filename) of type string is deprecated in /home/phindacademy/public_html/canteen/pos/edit_product.php on line 90
+[05-Jun-2025 05:55:37 UTC] PHP Warning:  unlink(): No such file or directory in /home/phindacademy/public_html/canteen/pos/edit_product.php on line 90
+[05-Jun-2025 05:57:02 UTC] PHP Warning:  unlink($old_product_image): No such file or directory in /home/phindacademy/public_html/canteen/pos/edit_product.php on line 90
+[05-Jun-2025 08:32:01 UTC] PHP Warning:  Undefined array key "customer" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 78
+[05-Jun-2025 08:32:49 UTC] PHP Warning:  Undefined array key "customer" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 78
+[05-Jun-2025 08:34:58 UTC] PHP Warning:  Undefined array key "customer" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 78
+[05-Jun-2025 08:38:32 UTC] PHP Warning:  Undefined array key "customerID" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 78
+[05-Jun-2025 09:46:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/phindacademy/public_html/canteen/pos/order_ajax.php:84
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(84): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 84
+[05-Jun-2025 09:46:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/phindacademy/public_html/canteen/pos/order_ajax.php:84
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(84): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 84
+[05-Jun-2025 09:47:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'cust_id' at row 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:84
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(84): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 84
+[05-Jun-2025 09:47:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'cust_id' at row 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:84
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(84): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 84
+[05-Jun-2025 09:47:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'cust_id' at row 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:84
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(84): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 84
+[05-Jun-2025 10:01:43 UTC] PHP Warning:  Undefined array key "sub_total" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 87
+[05-Jun-2025 10:01:43 UTC] PHP Warning:  Undefined array key "order_total" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 89
+[05-Jun-2025 10:01:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'sub_total' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:84
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(84): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 84
+[05-Jun-2025 10:01:44 UTC] PHP Warning:  Undefined array key "sub_total" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 87
+[05-Jun-2025 10:01:44 UTC] PHP Warning:  Undefined array key "order_total" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 89
+[05-Jun-2025 10:01:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'sub_total' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:84
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(84): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 84
+[05-Jun-2025 11:11:02 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "row" in /home/phindacademy/public_html/canteen/pos/order.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order.php on line 69
+[05-Jun-2025 11:12:40 UTC] PHP Parse error:  syntax error, unexpected token ")" in /home/phindacademy/public_html/canteen/pos/order.php on line 69
+[05-Jun-2025 11:13:51 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in /home/phindacademy/public_html/canteen/pos/order.php on line 69
+[05-Jun-2025 11:14:14 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in /home/phindacademy/public_html/canteen/pos/order.php on line 69
+[05-Jun-2025 11:15:39 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in /home/phindacademy/public_html/canteen/pos/order.php on line 69
+[05-Jun-2025 11:19:55 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in /home/phindacademy/public_html/canteen/pos/order.php on line 70
+[05-Jun-2025 11:19:58 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in /home/phindacademy/public_html/canteen/pos/order.php on line 70
+[05-Jun-2025 11:23:26 UTC] PHP Parse error:  syntax error, unexpected token ";" in /home/phindacademy/public_html/canteen/pos/order.php on line 69
+[05-Jun-2025 11:38:10 UTC] PHP Warning:  Undefined array key "order_number" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 48
+[05-Jun-2025 11:38:10 UTC] PHP Warning:  Undefined array key "cust_id" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 49
+[05-Jun-2025 11:39:25 UTC] PHP Warning:  Undefined array key "order_number" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 49
+[05-Jun-2025 11:39:25 UTC] PHP Warning:  Undefined array key "cust_id" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 50
+[05-Jun-2025 11:54:06 UTC] PHP Warning:  Trying to access array offset on value of type int in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 54
+[05-Jun-2025 11:54:06 UTC] PHP Warning:  Trying to access array offset on value of type int in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 54
+[05-Jun-2025 11:54:42 UTC] PHP Fatal error:  Uncaught TypeError: PDOStatement::fetchColumn(): Argument #1 ($column) must be of type int, string given in /home/phindacademy/public_html/canteen/pos/auth_function.php:41
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/auth_function.php(41): PDOStatement->fetchColumn('name')
+#1 /home/phindacademy/public_html/canteen/pos/order_ajax.php(54): getCustomerDetails(Object(PDO), 2)
+#2 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/auth_function.php on line 41
+[05-Jun-2025 11:54:54 UTC] PHP Fatal error:  Uncaught TypeError: PDOStatement::fetchColumn(): Argument #1 ($column) must be of type int, string given in /home/phindacademy/public_html/canteen/pos/auth_function.php:41
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/auth_function.php(41): PDOStatement->fetchColumn('name')
+#1 /home/phindacademy/public_html/canteen/pos/order_ajax.php(54): getCustomerDetails(Object(PDO), 2)
+#2 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/auth_function.php on line 41
+[05-Jun-2025 11:59:51 UTC] PHP Warning:  Undefined array key 8 in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 11:59:51 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 11:59:51 UTC] PHP Warning:  Undefined array key "" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 11:59:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'DESC LIMIT 0, 10' at line 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:45
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(45): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 45
+[05-Jun-2025 12:00:08 UTC] PHP Warning:  Undefined array key 8 in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 12:00:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 12:00:08 UTC] PHP Warning:  Undefined array key "" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 12:00:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'DESC LIMIT 0, 10' at line 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:45
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(45): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 45
+[05-Jun-2025 12:02:03 UTC] PHP Warning:  Undefined array key 9 in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 12:02:03 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 12:02:03 UTC] PHP Warning:  Undefined array key "" in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 22
+[05-Jun-2025 12:02:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'asc LIMIT 0, 10' at line 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:45
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(45): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 45
+[05-Jun-2025 12:03:55 UTC] PHP Warning:  Array to string conversion in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 20
+[15-Jun-2025 03:42:43 UTC] PHP Warning:  Undefined variable $user_type in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 7
+[15-Jun-2025 03:42:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/getCustomer.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 16
+[15-Jun-2025 03:43:35 UTC] PHP Warning:  Undefined variable $user_type in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 7
+[15-Jun-2025 03:43:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/getCustomer.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 16
+[15-Jun-2025 03:47:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:84
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 84
+[15-Jun-2025 03:48:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:50:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:50:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:53:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:54:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:54:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:56:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:56:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:57:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 03:58:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 04:01:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 04:02:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 04:03:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/add_order.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/add_order.php on line 72
+[15-Jun-2025 04:06:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in /home/phindacademy/public_html/canteen/pos/getCustomer.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 16
+[15-Jun-2025 04:09:51 UTC] PHP Parse error:  syntax error, unexpected token "as" in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 17
+[15-Jun-2025 04:10:56 UTC] PHP Parse error:  syntax error, unexpected token "as" in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 17
+[15-Jun-2025 04:23:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:23:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:24:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:24:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:24:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:25:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:25:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:26:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:26:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:26:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:111
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(111): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 111
+[15-Jun-2025 04:38:42 UTC] PHP Fatal error:  Uncaught ValueError: PDO::query(): Argument #1 ($query) cannot be empty in /home/phindacademy/public_html/canteen/pos/getCustomer.php:15
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/getCustomer.php(15): PDO->query('')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 15
+[15-Jun-2025 04:38:57 UTC] PHP Fatal error:  Uncaught ValueError: PDO::query(): Argument #1 ($query) cannot be empty in /home/phindacademy/public_html/canteen/pos/getCustomer.php:15
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/getCustomer.php(15): PDO->query('')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/getCustomer.php on line 15
+[15-Jun-2025 09:33:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/phindacademy/public_html/canteen/pos/getWallet.php:10
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/getWallet.php(10): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/getWallet.php on line 10
+[15-Jun-2025 10:25:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''1'' at line 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:138
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 138
+[15-Jun-2025 10:27:28 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''1'' at line 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:138
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 138
+[15-Jun-2025 10:28:48 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''1'' at line 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:138
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 138
+[15-Jun-2025 10:33:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1364 Field 'id' doesn't have a default value in /home/phindacademy/public_html/canteen/pos/order_ajax.php:144
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 144
+[15-Jun-2025 11:30:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1267 Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb4_0900_ai_ci,IMPLICIT) for operation '=' in /home/phindacademy/public_html/canteen/pos/get_category_data.php:13
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/get_category_data.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 13
+[15-Jun-2025 11:58:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function getCustomerDetails() in /home/phindacademy/public_html/canteen/pos/wallet_ajax.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/wallet_ajax.php on line 47
+[15-Jun-2025 14:07:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1267 Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb4_0900_ai_ci,IMPLICIT) for operation '=' in /home/phindacademy/public_html/canteen/pos/get_category_data.php:13
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/get_category_data.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 13
+[15-Jun-2025 14:07:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1267 Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb4_0900_ai_ci,IMPLICIT) for operation '=' in /home/phindacademy/public_html/canteen/pos/get_category_data.php:13
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/get_category_data.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 13
+[15-Jun-2025 14:07:47 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1267 Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb4_0900_ai_ci,IMPLICIT) for operation '=' in /home/phindacademy/public_html/canteen/pos/get_category_data.php:13
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/get_category_data.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 13
+[15-Jun-2025 14:12:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1267 Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb4_0900_ai_ci,IMPLICIT) for operation '=' in /home/phindacademy/public_html/canteen/pos/get_category_data.php:13
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/get_category_data.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 13
+[16-Jun-2025 03:22:45 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1267 Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb4_0900_ai_ci,IMPLICIT) for operation '=' in /home/phindacademy/public_html/canteen/pos/get_category_data.php:13
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/get_category_data.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 13
+[16-Jun-2025 03:23:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1267 Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb4_0900_ai_ci,IMPLICIT) for operation '=' in /home/phindacademy/public_html/canteen/pos/get_category_data.php:13
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/get_category_data.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 13
+[16-Jun-2025 03:49:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'CHICKEN BIRYANI WITH RAITA' for column 'product_id' at row 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:129
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(129): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 129
+[16-Jun-2025 03:49:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'CHICKEN BIRYANI WITH RAITA' for column 'product_id' at row 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:129
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(129): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 129
+[16-Jun-2025 04:01:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'CHEESE PIZZA' for column 'product_id' at row 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:129
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(129): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 129
+[16-Jun-2025 04:03:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'WATER' for column 'product_id' at row 1 in /home/phindacademy/public_html/canteen/pos/order_ajax.php:129
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(129): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 129
+[16-Jun-2025 05:08:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'vat' in 'order clause' in /home/phindacademy/public_html/canteen/pos/order_ajax.php:45
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(45): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 45
+[18-Jun-2025 09:02:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tbl_client.id' in 'on clause' in /home/phindacademy/public_html/canteen/pos/order_ajax.php:45
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(45): PDO->query('SELECT COUNT(*)...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 45
+[18-Jun-2025 09:03:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tbl_client.id' in 'on clause' in /home/phindacademy/public_html/canteen/pos/order_ajax.php:45
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(45): PDO->query('SELECT COUNT(*)...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 45
+[19-Jun-2025 04:11:13 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on null in /home/phindacademy/public_html/canteen/pos/get_category_data.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/get_category_data.php on line 17
+[19-Jun-2025 05:47:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`phindacademy_canteen`.`pos_order`, CONSTRAINT `pos_order_ibfk_1` FOREIGN KEY (`order_created_by`) REFERENCES `pos_user` (`user_id`)) in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 05:47:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`phindacademy_canteen`.`pos_order`, CONSTRAINT `pos_order_ibfk_1` FOREIGN KEY (`order_created_by`) REFERENCES `pos_user` (`user_id`)) in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 05:47:21 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`phindacademy_canteen`.`pos_order`, CONSTRAINT `pos_order_ibfk_1` FOREIGN KEY (`order_created_by`) REFERENCES `pos_user` (`user_id`)) in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 05:52:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 05:54:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cust_type' cannot be null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 06:04:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`phindacademy_canteen`.`pos_order`, CONSTRAINT `pos_order_ibfk_1` FOREIGN KEY (`order_created_by`) REFERENCES `pos_user` (`user_id`)) in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 06:18:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`phindacademy_canteen`.`pos_order`, CONSTRAINT `pos_order_ibfk_1` FOREIGN KEY (`order_created_by`) REFERENCES `pos_user` (`user_id`)) in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 06:26:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`phindacademy_canteen`.`pos_order`, CONSTRAINT `pos_order_ibfk_1` FOREIGN KEY (`order_created_by`) REFERENCES `pos_user` (`user_id`)) in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 06:28:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`phindacademy_canteen`.`pos_order`, CONSTRAINT `pos_order_ibfk_1` FOREIGN KEY (`order_created_by`) REFERENCES `pos_user` (`user_id`)) in /home/phindacademy/public_html/canteen/pos/order_ajax.php:128
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(128): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 128
+[19-Jun-2025 06:57:52 UTC] PHP Parse error:  Unmatched '}' in /home/phindacademy/public_html/canteen/pos/add_order.php on line 16
+[21-Jun-2025 10:06:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'category_id' in 'where clause' in /home/phindacademy/public_html/canteen/pos/edit_order_status.php:16
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/edit_order_status.php(16): PDOStatement->execute()
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/edit_order_status.php on line 16
+[21-Jun-2025 10:52:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'modify_date' in 'field list' in /home/phindacademy/public_html/canteen/pos/order_ajax.php:163
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(163): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 163
+[22-Jun-2025 18:13:53 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function execute() on null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 129
+[22-Jun-2025 18:14:03 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function execute() on null in /home/phindacademy/public_html/canteen/pos/order_ajax.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 129
+[22-Jun-2025 18:16:52 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '20250622-001' for key 'pos_order.order_number' in /home/phindacademy/public_html/canteen/pos/order_ajax.php:153
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(153): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 153
+[22-Jun-2025 18:17:02 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '20250622-001' for key 'pos_order.order_number' in /home/phindacademy/public_html/canteen/pos/order_ajax.php:153
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/order_ajax.php(153): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 153
+[22-Jun-2025 18:42:26 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string + int in /home/phindacademy/public_html/canteen/pos/order_ajax.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 140
+[22-Jun-2025 18:45:51 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Undefined constant "print_r" in /home/phindacademy/public_html/canteen/pos/order_ajax.php:135
+Stack trace:
+#0 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/order_ajax.php on line 135
+[23-Jun-2025 03:54:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'desc LIMIT 0, 10' at line 1 in /home/phindacademy/public_html/canteen/pos/wallet_history_ajax.php:53
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/wallet_history_ajax.php(53): PDO->query('SELECT * FROM w...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/wallet_history_ajax.php on line 53
+[23-Jun-2025 03:55:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'desc LIMIT 0, 10' at line 1 in /home/phindacademy/public_html/canteen/pos/wallet_history_ajax.php:53
+Stack trace:
+#0 /home/phindacademy/public_html/canteen/pos/wallet_history_ajax.php(53): PDO->query('SELECT * FROM w...')
+#1 {main}
+  thrown in /home/phindacademy/public_html/canteen/pos/wallet_history_ajax.php on line 53
+[23-Jun-2025 04:36:58 UTC] PHP Parse error:  syntax error, unexpected token ";" in /home/phindacademy/public_html/canteen/pos/wallet_recharge.php on line 90
+[23-Jun-2025 07:36:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mcrypt_module_open() in /home/phindbooks/public_html/phindbooks.ae/canteen/Crypto.php:9
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/ccavRequestHandler.php(21): encrypt('', '3E6202521390B75...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/Crypto.php on line 9
+[23-Jun-2025 12:56:32 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[23-Jun-2025 12:57:38 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[23-Jun-2025 12:57:53 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[23-Jun-2025 13:00:35 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[23-Jun-2025 13:15:20 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[23-Jun-2025 14:51:11 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[23-Jun-2025 14:51:19 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[24-Jun-2025 07:58:38 UTC] PHP Parse error:  Unclosed '{' on line 32 does not match ')' in /home/phindbooks/public_html/phindbooks.ae/canteen/user_change_password.php on line 38
+[25-Jun-2025 12:54:35 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php on line 29
+[25-Jun-2025 13:15:09 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'asc LIMIT 0, 10' at line 1 in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php:53
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php(53): PDO->query('SELECT * FROM w...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php on line 53
+[25-Jun-2025 13:19:38 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'asc LIMIT 0, 10' at line 1 in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php:53
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php(53): PDO->query('SELECT * FROM w...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php on line 53
+[25-Jun-2025 13:29:50 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_history_ajax.php on line 32
+[25-Jun-2025 13:29:54 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php on line 29
+[25-Jun-2025 13:42:23 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'create_date' cannot be null in /home/phindbooks/public_html/phindbooks.ae/canteen/ccavResponseHandler.php:51
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/ccavResponseHandler.php(51): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/ccavResponseHandler.php on line 51
+[25-Jun-2025 14:54:10 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'desc LIMIT 0, 10' at line 1 in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php:56
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php(56): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php on line 56
+[25-Jun-2025 14:54:14 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'desc LIMIT 0, 10' at line 1 in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php:56
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php(56): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php on line 56
+[25-Jun-2025 14:54:20 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'desc LIMIT 0, 25' at line 1 in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php:56
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php(56): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php on line 56
+[25-Jun-2025 14:55:03 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_name' in 'ORDER BY' in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php:56
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php(56): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php on line 56
+[25-Jun-2025 14:56:03 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'desc LIMIT 0, 10' at line 1 in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php:56
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php(56): PDO->query('SELECT * FROM p...')
+#1 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/order_ajax.php on line 56
+[26-Jun-2025 12:46:31 Asia/Dubai] PHP Fatal error:  Uncaught Error: Call to a member function fetchColumn() on null in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/wallet_ajax.php on line 29
+[31-Jul-2025 11:44:16 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'WHERE' in /home/phindbooks/public_html/phindbooks.ae/canteen/auth_function.php:83
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/auth_function.php(83): PDO->query('SELECT * FROM m...')
+#1 /home/phindbooks/public_html/phindbooks.ae/canteen/meal_plan_ajax.php(47): getMonth(Object(PDO), '2')
+#2 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/auth_function.php on line 83
+[31-Jul-2025 11:58:44 Asia/Dubai] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'WHERE' in /home/phindbooks/public_html/phindbooks.ae/canteen/auth_function.php:83
+Stack trace:
+#0 /home/phindbooks/public_html/phindbooks.ae/canteen/auth_function.php(83): PDO->query('SELECT * FROM m...')
+#1 /home/phindbooks/public_html/phindbooks.ae/canteen/meal_plan_ajax.php(47): getMonth(Object(PDO), '2')
+#2 {main}
+  thrown in /home/phindbooks/public_html/phindbooks.ae/canteen/auth_function.php on line 83
