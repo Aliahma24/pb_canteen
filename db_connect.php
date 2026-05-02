@@ -7,9 +7,16 @@ if (file_exists('config.php')) {
 $url = getenv('MYSQL_URL') ?: getenv('MYSQLURL');
 
 if ($url) {
-    // Use MYSQL_URL if available
+    // Parse the mysql:// URL
+    $dbparts = parse_url($url);
+    $host = $dbparts['host'];
+    $user = $dbparts['user'];
+    $pass = $dbparts['pass'];
+    $dbname = ltrim($dbparts['path'], '/');
+    $port = $dbparts['port'] ?: '3306';
+
     try {
-        $pdo = new PDO($url);
+        $pdo = new PDO("mysql:host=$host;dbname=$dbname;port=$port", $user, $pass);
         $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     } catch (PDOException $e) {
         die('DB ERROR (URL): ' . $e->getMessage());
